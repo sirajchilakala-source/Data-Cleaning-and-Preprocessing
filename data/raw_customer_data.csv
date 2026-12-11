@@ -1,0 +1,26 @@
+Customer ID,Full Name,Age,Gender,Education Level,Marital Status,Country,Annual Income,Signup Date,Total Spending,Web Purchases
+1001,  alice johnson ,29,female,Graduation,Single,USA,"$58,000",2022-05-14,620.50,5
+1002,Bob Smith,35.0,M,phd,married,United States,72000,14/06/2021,940.00,8
+1003,charlie BROWN,42,male,Master,Together,uk,65000,20-01-2023,510.25,4
+1004,Diana Prince,,F,grad,Divorced,India,"$49,500",2022/11/05,430.00,6
+1005,ethan hunt,51,Male,PhD,Married,INDIA,88000,Aug 03 2021,1250.75,10
+1006,Fiona Gallagher,27,FEMALE,bachelor,single,ca,41000,03 Dec 2023,310.00,3
+1007,George Miller,63,m,2n Cycle,Widow,Canada,"$95,000",2020-09-18,1480.00,11
+1008,Hannah Abbott,31,female,masters,Married,U.K.,54000,19-07-2022,,5
+1009,Ian Malcolm,47,Male,PhD,Divorced,Germany,110000,2021/03/25,1620.40,12
+1010,Julia Roberts,38,f,Graduation,Married,de,"$67,500",11/12/2022,790.00,7
+1002,Bob Smith,35.0,M,phd,married,United States,72000,14/06/2021,940.00,8
+1011,kevin hart,33,male,grad,Single,us,,2023-02-14,480.00,4
+1012,Laura Palmer,24,Female,Basic,single,India,32000,07-04-2023,215.50,2
+1013,Michael Scott,45,M,graduation,Married,U.S.A.,"$61,000",2021-10-30,730.00,
+1014,Nina Simone,56,,PhD,Widow,United Kingdom,92000,15/08/2020,1340.00,9
+1015,Oscar Martinez,39,male,Master,Together,ind,76000,2022-01-09,860.20,6
+,Missing Id User,30,Female,Graduation,Single,India,50000,2023-05-01,400.00,3
+1016,Paula Abdul,145,F,Graduation,Married,USA,83000,22-09-2021,980.00,8
+1017,Quentin Tarantino,59,Male,masters,Divorced,United States,225000,2020/12/01,2850.00,14
+1018,Rachel Green,28,female,grad,,Canada,"$53,000",18-03-2023,560.00,5
+1019,Steve Rogers,34,m,Bachelor,Single,uk,62000,2022-07-29,690.80,6
+1020,Tina Turner,61,Female,PhD,Widow,,89000,09/11/2021,1410.00,10
+1007,George Miller,63,m,2n Cycle,Widow,Canada,"$95,000",2020-09-18,1480.00,11
+1021,Uma Thurman,44,F,Master,Together,Germany,"$78,500",2023-06-15,910.00,7
+1022,Victor Hugo,52,male,2n Cycle,Married,in,71000,28-02-2022,825.00,6

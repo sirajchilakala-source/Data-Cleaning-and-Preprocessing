@@ -1,0 +1,23 @@
+customer_id,full_name,age,gender,education_level,marital_status,country,annual_income,signup_date,total_spending,web_purchases
+1001,Alice Johnson,29,Female,Graduation,Single,United States,58000.0,14-05-2022,620.5,5
+1002,Bob Smith,35,Male,PhD,Married,United States,72000.0,14-06-2021,940.0,8
+1003,Charlie Brown,42,Male,Master,Together,United Kingdom,65000.0,20-01-2023,510.25,4
+1004,Diana Prince,42,Female,Graduation,Divorced,India,49500.0,05-11-2022,430.0,6
+1005,Ethan Hunt,51,Male,PhD,Married,India,88000.0,03-08-2021,1250.75,10
+1006,Fiona Gallagher,27,Female,Graduation,Single,Canada,41000.0,03-12-2023,310.0,3
+1007,George Miller,63,Male,2n Cycle,Widow,Canada,95000.0,18-09-2020,1480.0,11
+1008,Hannah Abbott,31,Female,Master,Married,United Kingdom,54000.0,19-07-2022,825.0,5
+1009,Ian Malcolm,47,Male,PhD,Divorced,Germany,110000.0,25-03-2021,1620.4,12
+1010,Julia Roberts,38,Female,Graduation,Married,Germany,67500.0,11-12-2022,790.0,7
+1011,Kevin Hart,33,Male,Graduation,Single,United States,71000.0,14-02-2023,480.0,4
+1012,Laura Palmer,24,Female,Basic,Single,India,32000.0,07-04-2023,215.5,2
+1013,Michael Scott,45,Male,Graduation,Married,United States,61000.0,30-10-2021,730.0,6
+1014,Nina Simone,56,Unknown,PhD,Widow,United Kingdom,92000.0,15-08-2020,1340.0,9
+1015,Oscar Martinez,39,Male,Master,Together,India,76000.0,09-01-2022,860.2,6
+1016,Paula Abdul,42,Female,Graduation,Married,United States,83000.0,22-09-2021,980.0,8
+1017,Quentin Tarantino,59,Male,Master,Divorced,United States,225000.0,01-12-2020,2850.0,14
+1018,Rachel Green,28,Female,Graduation,Unknown,Canada,53000.0,18-03-2023,560.0,5
+1019,Steve Rogers,34,Male,Graduation,Single,United Kingdom,62000.0,29-07-2022,690.8,6
+1020,Tina Turner,61,Female,PhD,Widow,Unknown,89000.0,09-11-2021,1410.0,10
+1021,Uma Thurman,44,Female,Master,Together,Germany,78500.0,15-06-2023,910.0,7
+1022,Victor Hugo,52,Male,2n Cycle,Married,India,71000.0,28-02-2022,825.0,6

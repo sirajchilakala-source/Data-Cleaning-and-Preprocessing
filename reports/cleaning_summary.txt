@@ -1,0 +1,64 @@
+DATA CLEANING SUMMARY REPORT
+============================
+Project: Task 1 - Data Cleaning and Preprocessing
+Dataset: Synthetic Customer Personality Analysis (raw_customer_data.csv)
+
+Original number of rows       : 25
+Duplicate rows removed        : 2
+Rows dropped (missing ID)     : 1
+Final number of rows          : 22
+Total missing values (before) : 8
+Total missing values (after)  : 0
+
+Missing Values Before Cleaning (by raw column):
+  - Customer ID: 1
+  - Full Name: 0
+  - Age: 1
+  - Gender: 1
+  - Education Level: 0
+  - Marital Status: 1
+  - Country: 1
+  - Annual Income: 1
+  - Signup Date: 0
+  - Total Spending: 1
+  - Web Purchases: 1
+
+Columns Standardized (Header Rename):
+  - Customer ID -> customer_id
+  - Full Name -> full_name
+  - Age -> age
+  - Gender -> gender
+  - Education Level -> education_level
+  - Marital Status -> marital_status
+  - Country -> country
+  - Annual Income -> annual_income
+  - Signup Date -> signup_date
+  - Total Spending -> total_spending
+  - Web Purchases -> web_purchases
+
+Text Columns Standardized (Whitespace, Case & Abbreviations):
+  - full_name       : Trimmed whitespace and converted to Title Case
+  - gender          : Mapped variants (m/male/f/female) -> Male, Female, Unknown
+  - education_level : Mapped variants (grad/bachelor/phd/masters) -> Graduation, PhD, Master, 2n Cycle, Basic
+  - marital_status  : Normalized case -> Single, Married, Together, Divorced, Widow, Unknown
+  - country         : Mapped codes/abbreviations (in/ind/us/usa/uk/ca/de) -> Full country names, Unknown
+
+Date Standardization:
+  - signup_date     : Parsed mixed formats into datetime64[ns] and exported as dd-mm-yyyy
+
+Data Types Corrected:
+  - customer_id     : float64 -> int64
+  - age             : object/float64 -> int64
+  - annual_income   : object (currency strings) -> float64
+  - signup_date     : object -> datetime64[ns]
+  - total_spending  : float64 -> float64
+  - web_purchases   : float64 -> int64
+
+Outlier Analysis & Treatment:
+  - age IQR bounds  : [5.50, 79.50] | Domain range: [18, 100]
+    -> Impossible age values corrected with valid median (42): 1 (replaced: [145])
+  - annual_income IQR bounds: [16750.00, 128750.00]
+    -> Statistical outliers detected: 1 (retained as valid high-income customer record)
+
+Cleaned dataset saved to : C:\Users\user\.gemini\antigravity\scratch\data-cleaning-project\data\cleaned_customer_data.csv
+Summary report saved to  : C:\Users\user\.gemini\antigravity\scratch\data-cleaning-project\reports\cleaning_summary.txt
